@@ -1,0 +1,14 @@
+# dados baixados pelo notebook
+dados/
+
+# arquivos gerados
+resultados_e_figuras.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# material que não faz parte do repositório
+CLAUDE.md
+.claude/
+roteiro_do_video.md
+entrega.txt
