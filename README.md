@@ -6,7 +6,9 @@ A mesma rede neural é treinada 117 vezes no Fashion-MNIST, mudando uma escolha 
 
 Tudo está em um único notebook, que explica cada ideia antes de testá-la:
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/juliadollis/treinamento-de-redes-neurais/blob/main/treinamento_de_redes_neurais.ipynb)
+[`treinamento_de_redes_neurais.ipynb`](treinamento_de_redes_neurais.ipynb)
+
+O GitHub mostra o notebook já executado, com tabelas e gráficos, sem precisar rodar nada.
 
 ## Resultado em uma tabela
 
@@ -55,20 +57,16 @@ Todos os números acima vêm da execução gravada no notebook (CPU, sementes 0,
 
 ## Como rodar
 
-No Google Colab (não precisa instalar nada):
-
-1. Abrir o notebook pelo botão acima.
-2. Menu Ambiente de execução → Alterar o tipo de ambiente de execução → GPU.
-3. Menu Ambiente de execução → Executar tudo.
-
-No próprio computador:
+Não precisa de GPU: a rede e os dados são pequenos de propósito, e tudo roda em CPU num notebook comum.
 
 ```bash
 pip install -r requirements.txt
 jupyter notebook treinamento_de_redes_neurais.ipynb
 ```
 
-A execução completa leva de 10 a 30 minutos, conforme a máquina. Para um teste de poucos minutos, trocar `MODO_RAPIDO = False` por `True` na primeira célula de código. O Fashion-MNIST (cerca de 30 MB) é baixado sozinho na primeira execução.
+Depois, no menu, Run → Run All Cells.
+
+A execução completa leva de 10 a 30 minutos, conforme a máquina (foi medida num notebook sem ventoinha, em CPU). Para um teste de poucos minutos, trocar `MODO_RAPIDO = False` por `True` na primeira célula de código. O Fashion-MNIST (cerca de 30 MB) é baixado sozinho na primeira execução.
 
 Rodando de novo em outra máquina ou em GPU, os números mudam na primeira casa decimal e opções empatadas podem trocar de ordem. Os textos de leitura do notebook citam os números da execução gravada nele.
 
